@@ -25,4 +25,11 @@ signature: "v1.eyJzdWIiOiI1NzgwIiwiYXVkIjoiY2hhbGxlbmdlOndoYXQtaXQtc2hvd3MiLCJpY
 
 Reports the desk read as a one-day move stay in the count for the cause their tenant and channel select. The table footnotes them.
 
+## Engineering update
+
+The desk closed #4471 on 05 Oct.
+
+- **parser.** Fixed. `fix(dates): parse dd/mm for eu locales`
+- **hint.** Won't fix. booking-v3 form retired.
+
 <RenderStamp {signature} />

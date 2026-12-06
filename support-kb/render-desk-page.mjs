@@ -169,6 +169,12 @@ const html = `<!DOCTYPE html>
     <p><strong>parser.</strong> The shared parser reads every date month first. A day-first tenant's dates come out with the day and the month swapped. App, email, and a day-first hint all land here.</p>
     <p><strong>hint.</strong> booking-v3 prints <code>MM/DD/YYYY</code> under the date field. A day-first tenant's people type what that hint says, and the form reads the date the tenant's way. That is a different bug, and it only arrives on the form channel.</p>
     <p>Reports the desk read as a one-day move stay in the count for the cause their tenant and channel select. The table footnotes them.</p>
+    <h2>Engineering update</h2>
+    <p>The desk closed #4471 on 05 Oct.</p>
+    <ul>
+      <li><strong>parser.</strong> Fixed. <code>fix(dates): parse dd/mm for eu locales</code></li>
+      <li><strong>hint.</strong> Won't fix. booking-v3 form retired.</li>
+    </ul>
     <p class="stamp">desk ref <b>${deskRef(signature)}</b></p>
   </main>
   <footer>Pages are written by people. Tables and charts are built from data at render time.</footer>
