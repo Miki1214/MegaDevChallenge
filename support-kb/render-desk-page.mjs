@@ -52,7 +52,8 @@ function deskRef(signature) {
   return `DR-${out.slice(0, 4)}-${out.slice(4)}`;
 }
 
-const signature = 'Michal Ilczuk';
+const page = readFileSync(join(dirname(fileURLToPath(import.meta.url)), 'src/routes/kb/incidents/4471-two-problems/+page.svx'), 'utf8');
+const signature = page.match(/^signature:\s*"?([^"\n]+)"?/m)[1];
 const reviewed = '2026-12-06';
 const ticket = 4471;
 const merged = uniqueById(reports).filter((row) => row.mergedInto === ticket);

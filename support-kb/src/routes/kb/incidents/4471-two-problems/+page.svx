@@ -4,13 +4,13 @@ title: '#4471 · two problems in one ticket'
 owner: Michal Ilczuk
 status: open
 reviewed: 2026-12-06
-signature: Michal Ilczuk
+signature: "v1.eyJzdWIiOiI1NzgwIiwiYXVkIjoiY2hhbGxlbmdlOndoYXQtaXQtc2hvd3MiLCJpYXQiOjE3OTY1ODc1NDYsImV4cCI6MTc5NjY3Mzk0Nn0.Io6TMAV_ra4F2KvLHn63lJcNtTN1ky6r1PHjAgD0Nnc"
 ---
 
 <script>
   import CauseTable from '#lib/kb/CauseTable.svelte';
   import RenderStamp from '#lib/kb/RenderStamp.svelte';
-  const signature = 'Michal Ilczuk';
+  const signature = "v1.eyJzdWIiOiI1NzgwIiwiYXVkIjoiY2hhbGxlbmdlOndoYXQtaXQtc2hvd3MiLCJpYXQiOjE3OTY1ODc1NDYsImV4cCI6MTc5NjY3Mzk0Nn0.Io6TMAV_ra4F2KvLHn63lJcNtTN1ky6r1PHjAgD0Nnc";
 </script>
 
 #4471 was merged as one known date bug, with one fix queued. The cause table below is built from the reports. It shows more than one cause. The cause with the most reports owns the ticket. Each other cause was merged here and has no ticket of its own.
